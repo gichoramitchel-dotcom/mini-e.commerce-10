@@ -1,0 +1,14 @@
+body {
+  background-color: #f8f8f8;
+  font-family: Arial, sans-serif;
+}
+
+header {
+  background-color: pink;
+  padding: 20px;
+}
+
+button {
+  background-color: hotpink;
+  color: white;
+}
